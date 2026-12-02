@@ -1,5 +1,13 @@
 [
   {
+    "file": "20261202-123923.json",
+    "generated_at": "2026-12-02T12:39:23.804594+05:30",
+    "generated_at_ist": "2026-12-02 12:39:23",
+    "score": -14.982113891007137,
+    "label": "NEUTRAL / SIDEWAYS ⚖️",
+    "nifty_close": 25612.85
+  },
+  {
     "file": "20261029-233843.json",
     "generated_at": "2026-10-29T23:38:43.089589+05:30",
     "generated_at_ist": "2026-10-29 23:38:43",
@@ -14,13 +22,5 @@
     "score": 38.100741066697424,
     "label": "BULLISH 🟢",
     "nifty_close": 22942.2
-  },
-  {
-    "file": "20261029-002517.json",
-    "generated_at": "2026-10-29T00:25:17.763605+05:30",
-    "generated_at_ist": "2026-10-29 00:25:17",
-    "score": -5.733149820708069,
-    "label": "NEUTRAL / SIDEWAYS ⚖️",
-    "nifty_close": 22698.85
   }
 ]
